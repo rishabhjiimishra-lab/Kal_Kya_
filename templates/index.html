@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Astro AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<main class="container">
+    <section class="header">
+        <h1>Astro AI</h1>
+        <p>Swiss Ephemeris powered AI astrologer</p>
+    </section>
+
+    <form id="agentForm">
+        <label>
+            Name
+            <input id="name" type="text" value="Demo User">
+        </label>
+
+        <label>
+            Year
+            <input id="year" type="number" value="2001">
+        </label>
+
+        <label>
+            Month
+            <input id="month" type="number" min="1" max="12" value="8">
+        </label>
+
+        <label>
+            Day
+            <input id="day" type="number" min="1" max="31" value="15">
+        </label>
+
+        <label>
+            Hour
+            <input id="hour" type="number" step="0.25" value="10.5">
+        </label>
+
+        <label>
+            Place
+            <input id="placeName" type="text" value="New Delhi, India">
+        </label>
+
+        <label>
+            Latitude
+            <input id="latitude" type="number" step="0.0001" value="28.6139">
+        </label>
+
+        <label>
+            Longitude
+            <input id="longitude" type="number" step="0.0001" value="77.2090">
+        </label>
+
+        <label>
+            Timezone
+            <input id="timezoneOffset" type="number" step="0.5" value="5.5">
+        </label>
+
+        <label class="wide">
+            Ask the AI astrologer
+            <input id="question" type="text" value="Will I succeed in software engineering?">
+        </label>
+
+        <button type="submit">Run Agent</button>
+    </form>
+
+    <section id="summary" class="summary" hidden></section>
+    <pre id="result"></pre>
+</main>
+
+<script src="/static/app.js"></script>
+
+</body>
+</html>
